@@ -1,0 +1,18 @@
+{
+  "name": "talent-assistant",
+  "private": true,
+  "type": "module",
+  "description": "达人报名助理：已授权来源抽取、硬条件筛选、确认后报名",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "dev": "agent-sdk dev"
+  },
+  "dependencies": {
+    "@grok/agent-sdk": "^0.7.6",
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "typescript": "6.0.3"
+  }
+}
